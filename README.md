@@ -73,7 +73,10 @@ The models were evaluated using Mean Absolute Error (MAE), Root Mean Squared Err
 3. Open the Jupyter Notebook (`Time-Series Forecasting of Carbon Monoxide and Nitrogen Dioxide Levels.ipynb`).
 4. Run the cells sequentially to reproduce the preprocessing, modeling, and visualizations.
 
+
+---
+
 ## 👤 Author
 **Mehedi Hasan**
-🔗 **LinkedIn:** [https://www.linkedin.com/in/mehedi-hasan-094855388/](https://www.linkedin.com/in/mehedi-hasan-094855388/)
-🔗 **Kaggle:** [https://www.kaggle.com/mehedi71](https://www.kaggle.com/mehedi71)
+* 🔗 LinkedIn: [https://www.linkedin.com/in/mehedi-hasan-094855388/](https://www.linkedin.com/in/mehedi-hasan-094855388/)
+* 🔗 Kaggle: [https://www.kaggle.com/mehedi71](https://www.kaggle.com/mehedi71)
